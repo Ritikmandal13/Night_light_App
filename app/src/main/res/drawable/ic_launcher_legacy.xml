@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M24,24m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0"/>
+    
+    <!-- Moon shape -->
+    <path
+        android:fillColor="#FF6B35"
+        android:pathData="M24,6C15.2,6 8,13.2 8,22s7.2,16 16,16c2.9,0 5.6,-0.7 8,-2c-3.9,-2.2 -6.5,-6.4 -6.5,-11.2c0,-7.1 5.8,-12.9 12.9,-12.9c1.8,0 3.5,0.4 5,1C40.5,10.1 32.8,6 24,6z"/>
+</vector>
